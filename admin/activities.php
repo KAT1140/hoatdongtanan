@@ -617,6 +617,14 @@ $activities =
             color: #183522;
         }
 
+        @media (prefers-color-scheme: dark) {
+            .activity-name,
+            .date-text,
+            .table-wrapper td {
+                color: #e5eaf2 !important;
+            }
+        }
+
 
         .date-text {
 

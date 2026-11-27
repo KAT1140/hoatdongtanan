@@ -1501,6 +1501,14 @@ h3 {
         color: #e5eaf2 !important;
     }
 
+    .activity-name,
+    .date-text,
+    .table-container td,
+    .table-wrapper td,
+    .activities-panel td {
+        color: #e5eaf2 !important;
+    }
+
     td,
     tr,
     .activity-footer,
